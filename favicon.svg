@@ -1,1 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1e3a33"/><g transform="translate(13 9) scale(.32)" fill="none"><path d="M14 134V58C14 30 34 10 60 6c26 4 46 24 46 52v76" stroke="#c8a165" stroke-width="11"/><path d="M30 134V64c0-17 13-31 30-34 17 3 30 17 30 34v70M60 46v88" stroke="#c8a165" stroke-width="7"/><path d="M60 98c-5-8-5-16 0-24 5 8 5 16 0 24Z" fill="#c8a165"/><path d="M6 134h108" stroke="#c8a165" stroke-width="11"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs>
+  <radialGradient id="ssw-wood" cx="50%" cy="42%" r="62%">
+    <stop offset="0" stop-color="#8a5a2b"/><stop offset=".6" stop-color="#6b4220"/><stop offset="1" stop-color="#3f2410"/>
+  </radialGradient>
+  <linearGradient id="ssw-gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f3d79a"/><stop offset=".55" stop-color="#d4a650"/><stop offset="1" stop-color="#a87a2c"/>
+  </linearGradient>
+  <linearGradient id="ssw-rim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#e9c983"/><stop offset=".5" stop-color="#b8925a"/><stop offset="1" stop-color="#8f6d3a"/>
+  </linearGradient>
+  <radialGradient id="ssw-niche" cx="50%" cy="40%" r="70%">
+    <stop offset="0" stop-color="#3a2210"/><stop offset="1" stop-color="#1e1208"/>
+  </radialGradient>
+</defs>
+<!-- carved teak medallion -->
+<circle cx="120" cy="120" r="116" fill="url(#ssw-wood)"/>
+<g fill="none" stroke="#2c180a" stroke-opacity=".28" stroke-width="1.1">
+  <path d="M14 96C60 84 90 108 120 98S190 80 228 94"/><path d="M10 124C56 112 92 136 124 126S196 110 230 124"/>
+  <path d="M14 152C58 142 96 160 126 152S192 140 226 152"/><path d="M24 70C64 60 96 80 124 72S186 56 216 68"/>
+  <path d="M26 178C64 170 98 186 128 178S188 168 214 178"/>
+</g>
+<circle cx="120" cy="120" r="113" fill="none" stroke="url(#ssw-rim)" stroke-width="5"/>
+<circle cx="120" cy="120" r="104" fill="none" stroke="url(#ssw-rim)" stroke-width="1.4" opacity=".8"/>
+<g fill="url(#ssw-rim)">
+  <circle cx="120" cy="12.5" r="2.2"/><circle cx="174" cy="27" r="2.2"/><circle cx="213" cy="66" r="2.2"/><circle cx="227.5" cy="120" r="2.2"/>
+  <circle cx="213" cy="174" r="2.2"/><circle cx="66" cy="27" r="2.2"/><circle cx="27" cy="66" r="2.2"/><circle cx="12.5" cy="120" r="2.2"/>
+  <circle cx="27" cy="174" r="2.2"/><circle cx="66" cy="213" r="2.2"/><circle cx="174" cy="213" r="2.2"/>
+</g>
+<!-- shrine niche (mandapam arch) -->
+<path d="M52 196V112C52 72 84 44 120 40C156 44 188 72 188 112V196Z" fill="url(#ssw-niche)" stroke="url(#ssw-rim)" stroke-width="3.2"/>
+<!-- prabhavali: arch of flames -->
+<path d="M66 190V114C66 82 92 60 120 56C148 60 174 82 174 114V190" fill="none" stroke="#d9ae5c" stroke-width="2"/>
+<g fill="url(#ssw-gold)">
+  <path d="M120 49l3 7h-6z"/><path d="M98 55l4 6-7 1z"/><path d="M142 55l-4 6 7 1z"/><path d="M80 66l5 4-6 3z"/><path d="M160 66l-5 4 6 3z"/>
+  <path d="M68 82l5 3-6 4z"/><path d="M172 82l-5 3 6 4z"/><path d="M61 100l6 2-5 5z"/><path d="M179 100l-6 2 5 5z"/>
+  <path d="M59 120l6 1-5 5z"/><path d="M181 120l-6 1 5 5z"/><path d="M59 140l6 1-5 5z"/><path d="M181 140l-6 1 5 5z"/>
+</g>
+<!-- moon + sun above -->
+<path d="M111 25a9 9 0 0 0 18 0a12 12 0 0 1-18 0Z" fill="#e2bb6c"/>
+
+<!-- SHIVA (Swamy) -->
+<g fill="url(#ssw-gold)">
+  <path d="M74 64V178" stroke="#d9ae5c" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M74 46L77.5 60H70.5Z"/>
+  <path d="M65 50C64.5 60 67.5 66 74 66C80.5 66 83.5 60 83 50" fill="none" stroke="#e2bb6c" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M65 50L62.5 55.5L67 54ZM83 50L85.5 55.5L81 54Z"/>
+  <path d="M70 68H78V71.5H70Z"/>
+  <ellipse cx="74" cy="76" rx="3.2" ry="2.4"/>
+  <path d="M89 80L91.5 64Q96 56 100.5 64L103 80Z"/>
+  <path d="M86 63a5.5 5.5 0 0 0 9 -3a8 8 0 0 1 -9 3Z" fill="#f3d79a"/>
+  <ellipse cx="96" cy="86" rx="7.2" ry="8.2"/>
+  <circle cx="88.6" cy="89" r="1.8"/><circle cx="103.4" cy="89" r="1.8"/>
+  <path d="M93.5 94H98.5V99H93.5Z"/>
+  <path d="M81 100Q96 95 111 100L107.5 124H84.5Z"/>
+  <path d="M82 101L75.5 114L74 106" fill="none" stroke="#d9ae5c" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 101L115 116L121 112" fill="none" stroke="#d9ae5c" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 123H108L111 152H81Z"/>
+  <path d="M86 152H94.5V176H86ZM97.5 152H106V176H97.5Z"/>
+  <path d="M84 176H96L95 180H84ZM96.5 176H108.5L108 180H97.5Z"/>
+</g>
+<g stroke="#2a170a" stroke-linecap="round" fill="none">
+  <path d="M91 82.5H101M91.5 84.5H100.5" stroke-width=".8"/>
+  <path d="M88 108Q96 112 104 108M85 128H107M88 136L104 146" stroke-width="1"/>
+  <path d="M92 66H100M91 71H101M90 76H102" stroke-width=".9"/>
+</g>
+<!-- serpent around Shiva's neck -->
+<path d="M89 99Q96 104 103 99" fill="none" stroke="#2a170a" stroke-width="1.2"/>
+
+<!-- AMMAVARU (Parvathi) -->
+<g fill="url(#ssw-gold)">
+  <path d="M138 86L140 74Q144.5 64 149 74L151 86Z"/>
+  <path d="M141.5 74Q144.5 67 147.5 74Z" />
+  <circle cx="144.5" cy="65.5" r="2"/>
+  <ellipse cx="144.5" cy="92" rx="6.6" ry="7.6"/>
+  <circle cx="137.6" cy="95" r="1.7"/><circle cx="151.4" cy="95" r="1.7"/>
+  <path d="M142.2 99H146.8V104H142.2Z"/>
+  <path d="M132.5 106Q144.5 101 156.5 106Q156 115 151 123L139 124Q134.5 115 132.5 106Z"/>
+  <path d="M156 107L162 119L164 106" fill="none" stroke="#d9ae5c" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 104C160 100 160 95 164 91C168 95 168 100 164 104ZM164 104C159 103 157 99 158 96C161 97 163 100 164 104ZM164 104C169 103 171 99 170 96C167 97 165 100 164 104Z"/>
+  <path d="M133 107L128 122L130 135" fill="none" stroke="#d9ae5c" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M138.5 123L152 122Q160 132 157 176H134Q132 142 138.5 123Z"/>
+  <path d="M133 176H158L157.5 180H133.5Z"/>
+</g>
+<g stroke="#2a170a" stroke-linecap="round" fill="none">
+  <path d="M139.5 77H149.5M139 81.5H150" stroke-width=".9"/>
+  <path d="M136 111Q144.5 116 153 111" stroke-width="1"/>
+  <path d="M138 130Q147 128 155 134M137 146Q146 144 156 150M136 162Q146 160 157 165" stroke-width=".9"/>
+</g>
+<circle cx="144.5" cy="88.2" r="1.15" fill="#b3341f"/>
+<circle cx="96" cy="82" r="1" fill="#b3341f"/>
+
+<!-- lotus pedestal -->
+<g fill="url(#ssw-gold)">
+  <path d="M68 182H172L166 190H74Z"/>
+  <path d="M80 182Q86 172 92 182ZM94 182Q100 171 106 182ZM108 182Q114 170 120 182ZM120 182Q126 170 132 182ZM134 182Q140 171 146 182ZM148 182Q154 172 160 182Z"/>
+  <path d="M60 192H180V196H60Z"/>
+</g>
+<!-- woodwork: crossed chisel and mallet -->
+<g transform="translate(120 212)">
+  <path d="M-14 6L-3 -3" stroke="#d9ae5c" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M-3 -3L5 -10" stroke="#d9ae5c" stroke-width="1.8"/>
+  <path d="M14 6L4 -3" stroke="#d9ae5c" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="-6" y="-3.5" width="12" height="7" rx="1.4" transform="translate(1 -6) rotate(-48)" fill="url(#ssw-gold)"/>
+</g>
+</svg>
