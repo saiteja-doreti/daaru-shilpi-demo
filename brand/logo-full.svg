@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 200">
+  <title>Daaru Shilpi – Master Woodcraft</title>
+  <rect width="740" height="200" fill="#17110c"/>
+  <g transform="translate(40 30) scale(1)" fill="none">
+    <path d="M14 134V58C14 30 34 10 60 6c26 4 46 24 46 52v76" stroke="#c8a165" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M60 0v8" stroke="#c8a165" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy=".5" r="3" fill="#c8a165"/>
+    <path d="M30 134V64c0-17 13-31 30-34 17 3 30 17 30 34v70" stroke="#c8a165" stroke-width="2.5"/>
+    <path d="M60 46v88" stroke="#c8a165" stroke-width="2"/>
+    <path d="M60 98c-5-8-5-16 0-24 5 8 5 16 0 24Z" fill="#c8a165"/>
+    <path d="M60 98c-9-3-15-10-16-19 8 1 14 8 16 19Zm0 0c9-3 15-10 16-19-8 1-14 8-16 19Z" fill="#c8a165" opacity=".75"/>
+    <path d="M46 102h28" stroke="#c8a165" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="54" cy="116" r="2" fill="#c8a165"/><circle cx="66" cy="116" r="2" fill="#c8a165"/>
+    <path d="M6 134h108" stroke="#c8a165" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="190" y="104" fill="#faf6ef" font-family="Marcellus, 'Cormorant Garamond', Georgia, serif" font-size="54" letter-spacing="4">DAARU SHILPI</text>
+  <path d="M192 124h500" stroke="#c8a165" stroke-width="1.5"/>
+  <text x="192" y="156" fill="#c8a165" font-family="Jost, Arial, sans-serif" font-size="16" letter-spacing="4.5">MASTER WOODCRAFT · 30+ YEARS · TIRUPATI</text>
+</svg>
